@@ -6,6 +6,7 @@
 #include "screen.h"
 
 int main(void) {
+	//test push
 	int row;
 	printf("Pascal Triangle, the number of rows: ");
 	scanf("%d", &row);
